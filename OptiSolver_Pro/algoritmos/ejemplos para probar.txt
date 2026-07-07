@@ -1,0 +1,190 @@
+1. OPTIMIZACION 1D (NEWTON)
+
+Funcion:
+x**3 - 2*x - 5
+
+x0:
+0
+
+Resultado esperado:
+x ≈ 2.09455
+
+2. VARIAS VARIABLES
+
+EN EL CASO DE UNA VARIABLE COLOCAR EL MISMO EL OPTIMIZACION EN 1D
+
+EN EL CASO DE 2 VARIABLES PROBAR 
+	
+	FUNCION : x**2 + 2*y**2 + x*y
+	VALORES INICIALES:  X=1     Y=1
+	DEBE CONVERGER A 0,0
+
+EN EL CASO DE 3 VARIABLES PROBAR
+	FUNCION : x**2 + y**2 + z**2
+	X=1   Y=1   Z=1
+	DEBE CONVERGER A 0,0,0
+
+3 RESTRINGIDA.
+
+
+==============================
+CASO 1 VARIABLE
+==============================
+
+FUNCION:
+x**2
+RESTRICCION:
+x - 3
+
+LAGRANGIANO:
+L = x**2 + λ(x - 3)
+
+SISTEMA:
+2*x + λ = 0
+x - 3 = 0
+
+SOLUCIÓN:
+x = 3
+λ = -6
+
+VERIFICACIÓN:
+2*x + λ = 0
+
+
+==============================
+CASO 2 VARIABLES
+==============================
+
+FUNCION:
+x**2 + y**2
+RESTRICCION:
+ x + y - 1
+
+LAGRANGIANO:
+L = x**2 + y**2 + λ(x + y - 1)
+
+SISTEMA:
+2*x + λ = 0
+2*y + λ = 0
+x + y - 1 = 0
+
+SOLUCIÓN:
+x = 1/2
+y = 1/2
+λ = -1
+
+VERIFICACIÓN:
+2*x + λ = 0
+2*y + λ = 0
+
+
+==============================
+CASO 3 VARIABLES
+==============================
+
+FUNCION:
+x**2 + y**2 + z**2
+RESTRICCION:
+x + y + z - 1
+
+LAGRANGIANO:
+L = x**2 + y**2 + z**2 + λ(x + y + z - 1)
+
+SISTEMA:
+2*x + λ = 0
+2*y + λ = 0
+2*z + λ = 0
+x + y + z - 1 = 0
+
+SOLUCIÓN:
+x = 1/3
+y = 1/3
+z = 1/3
+λ = -2/3
+
+VERIFICACIÓN:
+2*x + λ = 0
+2*y + λ = 0
+2*z + λ = 0
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+4. CUADRATICA.
+
+	1 VARIABLE:
+	
+	FUNCIÓN OBJETIVO:
+	x**2 - 4*x + 4
+
+	DERIVADA:
+	df/dx = 2*x - 4
+
+	SISTEMA:
+	2*x - 4 = 0
+
+	PROCESO:
+	Resolviendo 2*x - 4 = 0
+
+	SOLUCIÓN:
+	x = [2]
+
+
+
+	2 VARIABLES:
+	
+	FUNCIÓN:
+	x2 + y2 - 4x - 6y
+
+	DERIVADAS PARCIALES:
+	∂f/∂x = 2x - 4
+	∂f/∂y = 2y - 6
+
+	SISTEMA:
+	2x - 4 = 0
+	2y - 6 = 0
+
+	PROCESO:
+	Solución 1:
+	x = 2
+	y = 3
+
+	VERIFICACIÓN:
+	∂f/∂x = 0	
+	∂f/∂y = 0
+	
+
+	3 VARIABLES:
+	FUNCIÓN:
+	x2 + y2 + z**2 - 2x - 4y - 6*z
+
+	DERIVADAS:
+	∂f/∂x = 2x - 2
+	∂f/∂y = 2y - 4
+	∂f/∂z = 2*z - 6
+
+	SISTEMA:
+	2x - 2 = 0
+	2y - 4 = 0
+	2*z - 6 = 0
+
+	PROCESO:
+	Solución 1:
+	x = 1
+	y = 2
+	z = 3
+
+	VERIFICACIÓN:
+	∂f/∂x = 0
+	∂f/∂y = 0
+	∂f/∂z = 0
+
